@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 4019ab0ac1657564ab7566ff44ca8ecb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8555261702209262260
+    second: Glossy Blue Shield Icon_0
+  - first:
+      213: -3087283190311869967
+    second: Glossy Blue Shield Icon_1
+  - first:
+      213: -3253497314781567387
+    second: Glossy Blue Shield Icon_2
+  - first:
+      213: -3916134294642817626
+    second: Glossy Blue Shield Icon_3
+  - first:
+      213: -7348782069878817682
+    second: Glossy Blue Shield Icon_4
+  - first:
+      213: -5431624595195543075
+    second: Glossy Blue Shield Icon_5
+  - first:
+      213: 5449087832053393296
+    second: Glossy Blue Shield Icon_6
+  - first:
+      213: 3742958402302267806
+    second: Glossy Blue Shield Icon_7
+  - first:
+      213: -2595589069637264604
+    second: Glossy Blue Shield Icon_8
+  - first:
+      213: 2947241846480152771
+    second: Glossy Blue Shield Icon_9
+  - first:
+      213: -6673369828409667007
+    second: Glossy Blue Shield Icon_10
+  - first:
+      213: 108685882483423858
+    second: Glossy Blue Shield Icon_11
+  - first:
+      213: -5921255841748991751
+    second: Glossy Blue Shield Icon_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 800
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 1499
+        height: 987
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d205f3fca954980800000000000000
+      internalID: -8555261702209262260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_1
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 943
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f12d68ab44c725d0800000000000000
+      internalID: -3087283190311869967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_2
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 767
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566e1c21e6149d2d0800000000000000
+      internalID: -3253497314781567387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_3
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 710
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5071b8b9817a9c0800000000000000
+      internalID: -3916134294642817626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_4
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 691
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cfc1994a1e30a90800000000000000
+      internalID: -7348782069878817682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_5
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 639
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1481a653efe94b0800000000000000
+      internalID: -5431624595195543075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_6
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 645
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0972273438c0f9b40800000000000000
+      internalID: 5449087832053393296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_7
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 623
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e915a4af5d8a1f330800000000000000
+      internalID: 3742958402302267806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_8
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 609
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b52614e7d9afbd0800000000000000
+      internalID: -2595589069637264604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_9
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 595
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8ad9e18d4b6e820800000000000000
+      internalID: 2947241846480152771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_10
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 559
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14215d28f7d6363a0800000000000000
+      internalID: -6673369828409667007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_11
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 441
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a3689fb31228100800000000000000
+      internalID: 108685882483423858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Blue Shield Icon_12
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 383
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f048502f2973dda0800000000000000
+      internalID: -5921255841748991751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glossy Blue Shield Icon_0: -8555261702209262260
+      Glossy Blue Shield Icon_1: -3087283190311869967
+      Glossy Blue Shield Icon_10: -6673369828409667007
+      Glossy Blue Shield Icon_11: 108685882483423858
+      Glossy Blue Shield Icon_12: -5921255841748991751
+      Glossy Blue Shield Icon_2: -3253497314781567387
+      Glossy Blue Shield Icon_3: -3916134294642817626
+      Glossy Blue Shield Icon_4: -7348782069878817682
+      Glossy Blue Shield Icon_5: -5431624595195543075
+      Glossy Blue Shield Icon_6: 5449087832053393296
+      Glossy Blue Shield Icon_7: 3742958402302267806
+      Glossy Blue Shield Icon_8: -2595589069637264604
+      Glossy Blue Shield Icon_9: 2947241846480152771
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

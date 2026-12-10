@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: fc48580cb4742ac4ba78f47309ebad53
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9193866708384104711
+    second: Glossy Pink Heart Icon_0
+  - first:
+      213: 5155510402027288503
+    second: Glossy Pink Heart Icon_1
+  - first:
+      213: 4680393372707520296
+    second: Glossy Pink Heart Icon_2
+  - first:
+      213: 7577001253938778965
+    second: Glossy Pink Heart Icon_3
+  - first:
+      213: 206319034695483997
+    second: Glossy Pink Heart Icon_4
+  - first:
+      213: -5091069821495302984
+    second: Glossy Pink Heart Icon_5
+  - first:
+      213: 7010591035231698981
+    second: Glossy Pink Heart Icon_6
+  - first:
+      213: -2664557496828768619
+    second: Glossy Pink Heart Icon_7
+  - first:
+      213: -4187600684445823733
+    second: Glossy Pink Heart Icon_8
+  - first:
+      213: 447106467547610407
+    second: Glossy Pink Heart Icon_9
+  - first:
+      213: 71839926682229885
+    second: Glossy Pink Heart Icon_10
+  - first:
+      213: 2589213857117501986
+    second: Glossy Pink Heart Icon_11
+  - first:
+      213: 7426966840244464119
+    second: Glossy Pink Heart Icon_12
+  - first:
+      213: -743864107884272700
+    second: Glossy Pink Heart Icon_13
+  - first:
+      213: 6086204694931430184
+    second: Glossy Pink Heart Icon_14
+  - first:
+      213: -4778889002956302782
+    second: Glossy Pink Heart Icon_15
+  - first:
+      213: -4824166135431960802
+    second: Glossy Pink Heart Icon_16
+  - first:
+      213: -6642476925775335931
+    second: Glossy Pink Heart Icon_17
+  - first:
+      213: 2264131179767725149
+    second: Glossy Pink Heart Icon_18
+  - first:
+      213: -6277381313874193047
+    second: Glossy Pink Heart Icon_19
+  - first:
+      213: -2931300040283713111
+    second: Glossy Pink Heart Icon_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 800
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 1487
+        height: 994
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9feb97e90f2d86080800000000000000
+      internalID: -9193866708384104711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_1
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 925
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7faa4456d0c8740800000000000000
+      internalID: 5155510402027288503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_2
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 799
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ff25589f814f040800000000000000
+      internalID: 4680393372707520296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_3
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 630
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553d5bbee7ae62960800000000000000
+      internalID: 7577001253938778965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_4
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 607
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d520d65a11efcd200800000000000000
+      internalID: 206319034695483997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_5
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 605
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4af0398f2e859b0800000000000000
+      internalID: -5091069821495302984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_6
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 543
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5200680276f9a4160800000000000000
+      internalID: 7010591035231698981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_7
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 553
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ecae5f217950bd0800000000000000
+      internalID: -2664557496828768619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_8
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 545
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d8c664d57a2e5c0800000000000000
+      internalID: -4187600684445823733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_9
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 513
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d74fe96f0743600800000000000000
+      internalID: 447106467547610407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_10
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 517
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c959e580a3ff000800000000000000
+      internalID: 71839926682229885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_11
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 446
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22af109e84cbee320800000000000000
+      internalID: 2589213857117501986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_12
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 447
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9606fcdf2e11760800000000000000
+      internalID: 7426966840244464119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_13
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 401
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c32568f8834da5f0800000000000000
+      internalID: -743864107884272700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_14
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 395
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bd3b78cea867450800000000000000
+      internalID: 6086204694931430184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_15
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 367
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246d4cd75c9fdadb0800000000000000
+      internalID: -4778889002956302782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_16
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 327
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17eb18957e1d0db0800000000000000
+      internalID: -4824166135431960802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_17
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 200
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50eae6aed6e21d3a0800000000000000
+      internalID: -6642476925775335931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_18
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 39
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cf0f6ef4fcb6f10800000000000000
+      internalID: 2264131179767725149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_19
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 31
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9659ada34f242e8a0800000000000000
+      internalID: -6277381313874193047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Pink Heart Icon_20
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 18
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a11dc0e42ee157d0800000000000000
+      internalID: -2931300040283713111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glossy Pink Heart Icon_0: -9193866708384104711
+      Glossy Pink Heart Icon_1: 5155510402027288503
+      Glossy Pink Heart Icon_10: 71839926682229885
+      Glossy Pink Heart Icon_11: 2589213857117501986
+      Glossy Pink Heart Icon_12: 7426966840244464119
+      Glossy Pink Heart Icon_13: -743864107884272700
+      Glossy Pink Heart Icon_14: 6086204694931430184
+      Glossy Pink Heart Icon_15: -4778889002956302782
+      Glossy Pink Heart Icon_16: -4824166135431960802
+      Glossy Pink Heart Icon_17: -6642476925775335931
+      Glossy Pink Heart Icon_18: 2264131179767725149
+      Glossy Pink Heart Icon_19: -6277381313874193047
+      Glossy Pink Heart Icon_2: 4680393372707520296
+      Glossy Pink Heart Icon_20: -2931300040283713111
+      Glossy Pink Heart Icon_3: 7577001253938778965
+      Glossy Pink Heart Icon_4: 206319034695483997
+      Glossy Pink Heart Icon_5: -5091069821495302984
+      Glossy Pink Heart Icon_6: 7010591035231698981
+      Glossy Pink Heart Icon_7: -2664557496828768619
+      Glossy Pink Heart Icon_8: -4187600684445823733
+      Glossy Pink Heart Icon_9: 447106467547610407
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

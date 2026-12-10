@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: e2baefd1b7cb41941a338368e1ed4626
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1176970900781481247
+    second: Melting Black Cat Sticker_0
+  - first:
+      213: -378290249998484484
+    second: Melting Black Cat Sticker_1
+  - first:
+      213: 9004643466165084874
+    second: Melting Black Cat Sticker_2
+  - first:
+      213: -4729039587896559741
+    second: Melting Black Cat Sticker_3
+  - first:
+      213: 1453681139090522404
+    second: Melting Black Cat Sticker_4
+  - first:
+      213: 5302506883931300750
+    second: Melting Black Cat Sticker_5
+  - first:
+      213: 6384580539913814892
+    second: Melting Black Cat Sticker_6
+  - first:
+      213: 1276918870379973830
+    second: Melting Black Cat Sticker_7
+  - first:
+      213: 4359439736572607101
+    second: Melting Black Cat Sticker_8
+  - first:
+      213: 7300554123466495569
+    second: Melting Black Cat Sticker_9
+  - first:
+      213: 3637731516810693588
+    second: Melting Black Cat Sticker_10
+  - first:
+      213: 2278151961139242909
+    second: Melting Black Cat Sticker_11
+  - first:
+      213: -660218983431645891
+    second: Melting Black Cat Sticker_12
+  - first:
+      213: -4722114482926331103
+    second: Melting Black Cat Sticker_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 1459
+        height: 906
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2c2fb933f8aafe0800000000000000
+      internalID: -1176970900781481247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_1
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 846
+        width: 243
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbb8da950b00caf0800000000000000
+      internalID: -378290249998484484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_2
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 895
+        width: 483
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2efc9168be6fc70800000000000000
+      internalID: 9004643466165084874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_3
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 847
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3877aa2ec831f5eb0800000000000000
+      internalID: -4729039587896559741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 564
+        width: 81
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4210d284b438c2410800000000000000
+      internalID: 1453681139090522404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_5
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 539
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83e9c3cae9469940800000000000000
+      internalID: 5302506883931300750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_6
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 482
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c634f619c269a9850800000000000000
+      internalID: 6384580539913814892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_7
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 481
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cccdfb72f688b110800000000000000
+      internalID: 1276918870379973830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_8
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 207
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7af126d757df7c30800000000000000
+      internalID: 4359439736572607101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_9
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 207
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156dbb89b47c05560800000000000000
+      internalID: 7300554123466495569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_10
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 143
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db8ebf7a81db7230800000000000000
+      internalID: 3637731516810693588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_11
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 139
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d976014732f9d9f10800000000000000
+      internalID: 2278151961139242909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_12
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 143
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d355692255e66d6f0800000000000000
+      internalID: -660218983431645891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melting Black Cat Sticker_13
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 93
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bd27885eda77eb0800000000000000
+      internalID: -4722114482926331103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Melting Black Cat Sticker_0: -1176970900781481247
+      Melting Black Cat Sticker_1: -378290249998484484
+      Melting Black Cat Sticker_10: 3637731516810693588
+      Melting Black Cat Sticker_11: 2278151961139242909
+      Melting Black Cat Sticker_12: -660218983431645891
+      Melting Black Cat Sticker_13: -4722114482926331103
+      Melting Black Cat Sticker_2: 9004643466165084874
+      Melting Black Cat Sticker_3: -4729039587896559741
+      Melting Black Cat Sticker_4: 1453681139090522404
+      Melting Black Cat Sticker_5: 5302506883931300750
+      Melting Black Cat Sticker_6: 6384580539913814892
+      Melting Black Cat Sticker_7: 1276918870379973830
+      Melting Black Cat Sticker_8: 4359439736572607101
+      Melting Black Cat Sticker_9: 7300554123466495569
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
